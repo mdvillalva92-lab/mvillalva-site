@@ -1,0 +1,110 @@
+
+---
+title: "Michelle Villalva"
+subtitle: |
+  Electronics Engineer and Data Analyst
+image: /Images/Myself.jpg
+format:
+  html:
+    grid:
+      body-width: 800px
+about:
+  id: edu-exp
+  template: solana
+  image-width: 9em
+  image-shape: round
+  links:
+    - text: '{{< iconify fa7-solid:envelope title="Envelope logo for email" label="Envelope logo for email" >}}'
+      href: "mailto:michelle.villalva92@gmail.com"
+      aria-label: "Envelope logo for email"
+    - text: '{{< iconify fa7-brands:linkedin title="LinkedIn logo linking to mickaelcanouil account" label="LinkedIn logo linking to mickaelcanouil account" >}}'
+      href: "https://www.linkedin.com/in/mdvillalva1/"
+      aria-label: "LinkedIn logo linking to mickaelcanouil account"
+      target: _blank
+
+---
+
+:::: {#edu-exp}
+:::
+
+
+:::: {#edu-exp}
+:::
+
+:::: {.about-body}
+
+I am a consultant in __*Biostatistics*__ and a __*freelance*__ developer specialising in the Quarto and R ecosystems.  
+I combine expertise in genetics and multi-omics analysis with open-source development, bridging academic/private research with practical tool creation.
+
+:::: {.highlight}
+
+I am __*available*__ for both short-term and extended engagements on __*Quarto related projects*__.
+
+
+
+
+## {{< iconify octicon:briefcase-24 >}} What I Do
+
+I translate complex biostatistical challenges into elegant, user-friendly solutions.
+My work spans multi-omics data analysis (*e.g.*, genetics, proteomics, metabolomics, transcriptomics, *etc.*) mostly in a research setting, R package development, and Quarto ecosystem contributions.
+
+## {{< iconify octicon:beaker-24 >}} Research & Publications
+
+:::: {.highlight}
+
+__*49 peer-reviewed papers*__ in top-tier journals.
+
+:::
+
+I have published 49 peer-reviewed papers in top-tier journals including Nature and Nature Genetics, with my most recent [co-last author publication in Nature Communications (2024)](https://doi.org/10.1038/s41467-024-53687-3) presenting a framework for GWAS[^gwas] using repeated measures data.
+
+[^gwas]: Genome-Wide Association Studies.
+
+## {{< iconify octicon:code-24 >}} Open Source Contributions
+
+:::: {.highlight}
+
+Creator of the __*[Quarto Extensions Directory](https://m.canouil.dev/quarto-extensions/)*__, __*[Quarto Wizard](https://github.com/mcanouil/quarto-wizard)*__ Visual Studio Code extension, and __*[Awesome Quarto](https://github.com/mcanouil/awesome-quarto)*__ repository, with __*15+ Quarto extensions*__ developed.
+
+:::
+
+I have developed a few {{< iconify fa7-brands:r-project title="R" label="R" >}}&nbsp;packages (_e.g._,&nbsp;[insane](https://github.com/mcanouil/insane), [NACHO](https://github.com/mcanouil/NACHO)), and although some are not very useful, they are most definitely entertaining (_i.e._,&nbsp;[ggpacman](https://github.com/mcanouil/ggpacman)).
+
+I created the [Quarto Extensions Directory](https://m.canouil.dev/quarto-extensions/), the [Quarto Wizard](https://github.com/mcanouil/quarto-wizard) Visual Studio Code extension, and have developed 15+ Quarto extensions.
+My [Awesome Quarto repository](https://github.com/mcanouil/awesome-quarto) serves as a comprehensive resource for the Quarto community.
+
+## {{< iconify octicon:mortar-board-24 >}} Teaching & Workshops
+
+I have developed workshop materials covering {{< iconify fa7-brands:r-project title="R" label="R" >}} fundamentals, and Quarto, with pre-configured Dev Container templates for reproducible teaching environments.
+
+## {{< iconify octicon:tools-24 >}} Technical Skills
+
+Whilst grounded in genetics and multi-omics, my skills extend across modern data science and software development.
+I work with Docker multi-stage builds, Dev Containers, CI/CD pipelines with GitHub Actions or Google Cloud Platform services, production Shiny dashboards, HTML/CSS/JavaScript, and Visual Studio Code extensions.
+I support polyglot data science projects with deep {{< iconify fa7-brands:r-project title="R" label="R" >}} expertise complemented by Python integration.
+My publishing systems mastery covers the full Quarto multi-format pipeline (*e.g.*, HTML, PDF via Typst, Reveal.js), website creation, and book authoring.
+
+## {{< iconify octicon:star-24 >}} Interests {.interests}
+
+- Quarto Extensions
+- Multi-omics Data Analysis
+- Longitudinal & Mixed Models
+- Data Visualisation & Storytelling
+- R Package Development
+- Reproducible Research
+- Statistical Genetics
+- Open Source Contributions
+- Cinephile
+
+## {{< iconify octicon:mortar-board-24 >}} Education {.education}
+
+- **_Ph.D._ in Biostatistics**, **2017**  
+  *University of Lille, France*
+
+- **_M.Sc._ in Biostatistics, Bioinformatics and Genomics** (*Specialised in Biostatistics*), **2011**  
+  *University Claude Bernard Lyon 1, France*
+
+- **_B.Sc._ in Biology** (*Specialised in Biostatistics*), **2009**  
+  *University Claude Bernard Lyon 1, France*
+
+:::

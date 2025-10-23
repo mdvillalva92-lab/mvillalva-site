@@ -1,0 +1,200 @@
+/* =========================================
+   Michelle Villalva — styles.css (Quarto)
+   Profesional + creativo, listo para light/dark
+   ========================================= */
+
+/* ---------- Paleta base (profesional) ---------- */
+:root{
+  --brand:   #1E3A8A;  /* azul corporativo */
+  --accent:  #0EA5E9;  /* acento sutil */
+  --title:   #1E293B;  /* título profesional */
+  --text:    #0F172A;  /* texto principal */
+  --muted:   #6B7280;  /* texto secundario */
+
+  --nav-bg:  #111827;  /* navbar (light) */
+  --nav-fg:  #FFFFFF;  /* texto/iconos navbar */
+
+  --card-bg: #FFFFFF;
+  --card-br: rgba(0,0,0,.06);
+}
+
+/* Variables para modo oscuro */
+body.quarto-dark{
+  --brand:   #93C5FD;  /* azul claro en dark */
+  --accent:  #38BDF8;
+  --title:   #E5E7EB;
+  --text:    #E5E7EB;
+  --muted:   #9CA3AF;
+
+  --nav-bg:  #0B1220;   /* navbar (dark) */
+  --nav-fg:  #E5E7EB;
+
+  --card-bg: #0F172A;
+  --card-br: rgba(255,255,255,.08);
+}
+
+/* ---------- Fondo general elegante ---------- */
+html, body {
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: var(--text);
+  background:
+     radial-gradient(1200px 500px at 85% -10%, rgba(30,58,138,.08), transparent 60%),
+     radial-gradient(900px 360px at -10% -10%, rgba(14,165,233,.06), transparent 60%),
+     linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.02) 100%);
+}
+body.quarto-dark{
+  background:
+     radial-gradient(1200px 500px at 85% -10%, rgba(147,197,253,.08), transparent 60%),
+     radial-gradient(900px 360px at -10% -10%, rgba(56,189,248,.07), transparent 60%),
+     linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.03) 100%);
+}
+
+/* ---------- Navbar: colores + iconos visibles ---------- */
+.navbar, .navbar.navbar-expand-lg {
+  background: var(--nav-bg) !important;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.navbar .navbar-brand, .navbar a, .navbar .nav-link {
+  color: var(--nav-fg) !important;
+}
+.navbar .nav-link:hover { opacity: .9; }
+
+/* iconos (lupa / luna / estrellas) en ambos modos */
+.quarto-navbar-tools .bi,
+.quarto-search .bi-search,
+button.quarto-color-scheme-toggle .bi,
+button.quarto-color-scheme-toggle i {
+  color: var(--nav-fg) !important;
+  opacity: .95;
+}
+
+/* botón de toggle: borde sutil para que “respire” */
+button.quarto-color-scheme-toggle {
+  border: 1px solid rgba(255,255,255,.18) !important;
+  background: transparent;
+}
+body.quarto-light button.quarto-color-scheme-toggle{
+  border-color: rgba(0,0,0,.15) !important;
+}
+
+/* campo de búsqueda (si usas caja completa) */
+#quarto-search .aa-DetachedSearchButton, 
+#quarto-search .aa-Form, 
+#quarto-search .aa-Input, 
+form[role="search"] input {
+  border-radius: 10px !important;
+  border: 1px solid color-mix(in oklab, var(--brand) 35%, #999);
+}
+
+/* ---------- Título de la página (sin morado) ---------- */
+h1, h2, h3 { letter-spacing: -0.015em; font-weight: 800; }
+.quarto-title .title {
+  font-weight: 800;
+  color: var(--title);   /* ahora profesional */
+  letter-spacing: -0.02em;
+}
+
+/* ---------- Links ---------- */
+a { text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- Banda superior suave (opcional) ---------- */
+.hero-band {
+  background: linear-gradient(135deg, rgba(30,58,138,.08), rgba(14,165,233,.06));
+  border-bottom: 1px solid rgba(0,0,0,.06);
+  padding: 28px 0 8px 0;
+  margin: -18px 0 18px 0;
+}
+body.quarto-dark .hero-band{
+  background: linear-gradient(135deg, rgba(147,197,253,.10), rgba(56,189,248,.06));
+  border-bottom: 1px solid rgba(255,255,255,.06);
+}
+
+/* ---------- “Pills” para tus enlaces de contacto ---------- */
+a.pill {
+  display: inline-flex; align-items: center; gap: .5rem;
+  padding: .45rem .8rem; border-radius: 999px;
+  border: 1px solid color-mix(in oklab, var(--brand) 55%, #999);
+  font-weight: 600;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+a.pill:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(0,0,0,.06); }
+body.quarto-dark a.pill:hover { box-shadow: 0 8px 20px rgba(0,0,0,.35); }
+
+/* ---------- Imagen de perfil ---------- */
+img[alt*="profile"], .quarto-title-meta img {
+  border-radius: 999px !important;
+  border: 3px solid color-mix(in oklab, var(--brand) 60%, white);
+  box-shadow: 0 10px 24px rgba(0,0,0,.08);
+}
+body.quarto-dark img[alt*="profile"], body.quarto-dark .quarto-title-meta img{
+  border-color: color-mix(in oklab, var(--brand) 70%, #222);
+  box-shadow: 0 10px 24px rgba(0,0,0,.55);
+}
+
+/* ---------- Tarjetas de sección ---------- */
+.section-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-br);
+  border-radius: 16px; padding: 18px 20px; margin: 18px 0;
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.section-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0,0,0,.08);
+}
+body.quarto-dark .section-card:hover {
+  box-shadow: 0 14px 30px rgba(0,0,0,.65);
+}
+
+/* ---------- Subrayado animado en títulos de sección ---------- */
+.section-title { position: relative; display: inline-block; padding-bottom: 6px; }
+.section-title::after {
+  content: ""; position: absolute; left: 0; right: 60%;
+  bottom: 0; height: 3px; border-radius: 2px; background: var(--brand);
+  transition: right .35s ease;
+}
+.section-title:hover::after { right: 0; }
+
+/* ---------- Chips de habilidades ---------- */
+.chip {
+  display:inline-block; padding:.3rem .6rem; margin:.15rem;
+  border-radius:999px; font-size:.85rem; font-weight:600;
+  background: color-mix(in oklab, white 90%, var(--brand) 10%);
+  border:1px solid rgba(0,0,0,.06);
+}
+body.quarto-dark .chip{
+  background: color-mix(in oklab, #0B1220 88%, var(--brand) 12%);
+  border-color: rgba(255,255,255,.10);
+}
+
+/* ---------- Botón primario (CTA) ---------- */
+.btn-primary {
+  display:inline-flex; align-items:center; gap:.5rem;
+  background: var(--brand); color:#fff !important; font-weight:700;
+  padding:.55rem 1rem; border-radius:12px; border:0;
+  box-shadow: 0 8px 18px rgba(30,58,138,.22);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.btn-primary:hover { transform: translateY(-1px); box-shadow:0 12px 24px rgba(30,58,138,.28); }
+
+/* ---------- Animaciones sutiles ---------- */
+@keyframes fadeUp { from{opacity:0; transform:translateY(14px)} to{opacity:1; transform:none} }
+.reveal { opacity: 0; animation: fadeUp .6s ease-out forwards; }
+.reveal.delay-1 { animation-delay: .08s; }
+.reveal.delay-2 { animation-delay: .16s; }
+.reveal.delay-3 { animation-delay: .24s; }
+.revealed { opacity: 1 !important; transform: none !important; }
+
+/* ---------- Accesibilidad: foco visible ---------- */
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+/* ---------- Respeto “reduced motion” ---------- */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
