@@ -1,110 +1,107 @@
-
 ---
 title: "Michelle Villalva"
 subtitle: |
-  Electronics Engineer and Data Analyst
-image: /Images/Myself.jpg
+  MBA Candidate, Electronics Engineer, and Operations & Business Data Analyst.
+image: Images/Myself.jpg
 format:
   html:
     grid:
-      body-width: 800px
+      body-width: 1100px
+      margin-width: 250px
 about:
   id: edu-exp
   template: solana
-  image-width: 9em
+  image-width: 10em
   image-shape: round
   links:
     - text: '{{< iconify fa7-solid:envelope title="Envelope logo for email" label="Envelope logo for email" >}}'
       href: "mailto:michelle.villalva92@gmail.com"
       aria-label: "Envelope logo for email"
+      target: _blank
     - text: '{{< iconify fa7-brands:linkedin title="LinkedIn logo linking to mickaelcanouil account" label="LinkedIn logo linking to mickaelcanouil account" >}}'
       href: "https://www.linkedin.com/in/mdvillalva1/"
-      aria-label: "LinkedIn logo linking to mickaelcanouil account"
+      aria-label: "LinkedIn logo linking to Michelle account"
       target: _blank
-
+    - text: "{{< iconify fa6-solid:phone title='Phone icon' >}}"
+      href: "tel:+17782271619"
+      aria-label: "Phone number"
+      target: _blank
 ---
-
 :::: {#edu-exp}
 :::
-
-
-:::: {#edu-exp}
-:::
-
 :::: {.about-body}
 
-I am a consultant in __*Biostatistics*__ and a __*freelance*__ developer specialising in the Quarto and R ecosystems.  
-I combine expertise in genetics and multi-omics analysis with open-source development, bridging academic/private research with practical tool creation.
+I am an MBA candidate and Electronics Engineer specializing in healthcare operations, data analytics, and process optimization. My experience leading clinical centers has strengthened my ability to drive data-based improvements, ensure quality compliance, and implement sustainable initiatives. 
+
+Guided by the belief that innovation must serve people, I aim to create systems that deliver lasting impact.
 
 :::: {.highlight}
-
-I am __*available*__ for both short-term and extended engagements on __*Quarto related projects*__.
-
-
-
-
-## {{< iconify octicon:briefcase-24 >}} What I Do
-
-I translate complex biostatistical challenges into elegant, user-friendly solutions.
-My work spans multi-omics data analysis (*e.g.*, genetics, proteomics, metabolomics, transcriptomics, *etc.*) mostly in a research setting, R package development, and Quarto ecosystem contributions.
-
-## {{< iconify octicon:beaker-24 >}} Research & Publications
-
-:::: {.highlight}
-
-__*49 peer-reviewed papers*__ in top-tier journals.
-
+[“Leading change through systems that serve people”-  Michelle V.](https://www.linkedin.com/in/mdvillalva1/)  
 :::
 
-I have published 49 peer-reviewed papers in top-tier journals including Nature and Nature Genetics, with my most recent [co-last author publication in Nature Communications (2024)](https://doi.org/10.1038/s41467-024-53687-3) presenting a framework for GWAS[^gwas] using repeated measures data.
-
-[^gwas]: Genome-Wide Association Studies.
-
-## {{< iconify octicon:code-24 >}} Open Source Contributions
-
-:::: {.highlight}
-
-Creator of the __*[Quarto Extensions Directory](https://m.canouil.dev/quarto-extensions/)*__, __*[Quarto Wizard](https://github.com/mcanouil/quarto-wizard)*__ Visual Studio Code extension, and __*[Awesome Quarto](https://github.com/mcanouil/awesome-quarto)*__ repository, with __*15+ Quarto extensions*__ developed.
-
-:::
-
-I have developed a few {{< iconify fa7-brands:r-project title="R" label="R" >}}&nbsp;packages (_e.g._,&nbsp;[insane](https://github.com/mcanouil/insane), [NACHO](https://github.com/mcanouil/NACHO)), and although some are not very useful, they are most definitely entertaining (_i.e._,&nbsp;[ggpacman](https://github.com/mcanouil/ggpacman)).
-
-I created the [Quarto Extensions Directory](https://m.canouil.dev/quarto-extensions/), the [Quarto Wizard](https://github.com/mcanouil/quarto-wizard) Visual Studio Code extension, and have developed 15+ Quarto extensions.
-My [Awesome Quarto repository](https://github.com/mcanouil/awesome-quarto) serves as a comprehensive resource for the Quarto community.
-
-## {{< iconify octicon:mortar-board-24 >}} Teaching & Workshops
-
-I have developed workshop materials covering {{< iconify fa7-brands:r-project title="R" label="R" >}} fundamentals, and Quarto, with pre-configured Dev Container templates for reproducible teaching environments.
-
-## {{< iconify octicon:tools-24 >}} Technical Skills
-
-Whilst grounded in genetics and multi-omics, my skills extend across modern data science and software development.
-I work with Docker multi-stage builds, Dev Containers, CI/CD pipelines with GitHub Actions or Google Cloud Platform services, production Shiny dashboards, HTML/CSS/JavaScript, and Visual Studio Code extensions.
-I support polyglot data science projects with deep {{< iconify fa7-brands:r-project title="R" label="R" >}} expertise complemented by Python integration.
-My publishing systems mastery covers the full Quarto multi-format pipeline (*e.g.*, HTML, PDF via Typst, Reveal.js), website creation, and book authoring.
-
-## {{< iconify octicon:star-24 >}} Interests {.interests}
-
-- Quarto Extensions
-- Multi-omics Data Analysis
-- Longitudinal & Mixed Models
-- Data Visualisation & Storytelling
-- R Package Development
-- Reproducible Research
-- Statistical Genetics
-- Open Source Contributions
-- Cinephile
+<img class="brand-mark" src="images/Logo.png" alt="MV" />
 
 ## {{< iconify octicon:mortar-board-24 >}} Education {.education}
 
-- **_Ph.D._ in Biostatistics**, **2017**  
-  *University of Lille, France*
+- **M.Sc. in Business Administration** (*Specialised in Business Analytics*), **(2026)**  
+  *University Canada West, Canada*
 
-- **_M.Sc._ in Biostatistics, Bioinformatics and Genomics** (*Specialised in Biostatistics*), **2011**  
-  *University Claude Bernard Lyon 1, France*
+- **M.Sc. in Biomedical Engineering**, **2021**  
+  *Escuela Politecnica del Litoral, Ecuador*
 
-- **_B.Sc._ in Biology** (*Specialised in Biostatistics*), **2009**  
-  *University Claude Bernard Lyon 1, France*
+- **B.Sc.in Engineering** (*Specialised in Electronics and Telecommunications*), **2016**  
+  *University of Armed-Forces ESPE, Ecuador*
 
 :::
+
+## {{< iconify octicon:briefcase-24 >}} Professional Experience
+
+- **Operations Manager**, **_(2023 - 2024)_**  
+  *Nefromedic, Ecuador*<br>
+  **-** Implemented process improvements that raised client satisfaction levels to 90%, focusing on service quality.<br>
+  **-** Developed Excel-based dashboards that increased visibility of KPIs by 90%, supporting data-driven decision-making.<br>
+  **-** Optimized healthcare resource utilization by 10% through redesigned workflows and standardized operational processes.<br>
+  **-** Ensured compliance with ISO 9001:2015 quality standards, preparing the organization for successful internal audits.
+
+- **Maintenance Supervisor**, **_(2019 - 2023)_**  
+  *Nefromedic, Ecuador*<br>
+  **-** Achieved 90% compliance with the preventive maintenance plan, improving biomedical equipment
+  reliability.<br>
+  **-** Standardized maintenance procedures under ISO 9001:2015, strengthening safety and regulatory
+  alignment.<br>
+  **-** Supervised and trained a team of 3 technicians, ensuring adherence to protocols and timely corrective
+  actions.<br>
+
+- **Volunteer Data Analyst**, **_(2013 - 2015)_**  
+  *University of Armed Forces, Ecuador*<br>
+  **-** Conducted statistical and computational analysis of seismic datasets using MATLAB.<br>
+  **-** Supported research on the detection and classification of seismic signals.<br>
+  **-** Contributed to 3 scientific publications, reinforcing academic expertise in data analysis and reporting.<br>
+
+## {{< iconify octicon:mortar-board-24 >}} Certifications & Workshops
+
+- **Excel Essential Training (Microsoft 365)**, **(2025)**  
+  *LinkedIn Learning*
+
+- **Internal Auditor ISO 9001:2015**, **2023**  
+  *SGS Ecuador*
+
+- **Transformational Leadership & Strategic Coaching Program**, **2024**  
+  *Universidad de los Hemisferios Ecuador*
+
+## {{< iconify octicon:tools-24 >}} Skills & Strengths {.interests}
+
+- Excel Advanced
+- Jira
+- Analytical & Strategic Thinking
+- Forescasting Models
+- Process Mapping
+- ISO 9001:2015 Implementation
+- Biomedical Maintenance Planning
+- Continuous Improvement
+- Effective Communication
+
+
+
+
+

@@ -1,46 +1,78 @@
 project:
   type: website
+  output-dir: docs
 
 website:
-  title: "Michelle Villalva"
+  title: "Portafolio"
+  description: "A Portfolio by Michelle Villalva"
+  favicon: Images/Logo.png
+  image: Images/Myself.jpg
+  open-graph: true
+  twitter-card: true
+  page-navigation: true
+  back-to-top-navigation: true
+  page-footer:
+    border: true
+    left: |
+      Powered by [{{< iconify simple-icons:quarto title="Quarto Logo" label="Quarto Logo" >}} Quarto](https://quarto.org).
+    right: |
+      &copy; 2025 Michelle Villalva. {{< iconify octicon:heart-fill-16 title="Heart" label="Heart" >}}.
   navbar:
-    background: "#1F2937"     # color profesional navbar
-    foreground: "#FFFFFF"     # texto/iconos en navbar
-    search: true              # muestra la caja/ícono de búsqueda
-    left:
-      - text: "Home"
+    title: "PORTAFOLIO"
+    search: true
+    background: dark
+    logo: Images/Logo.png
+    logo-alt: "Michelle Villalva Logo"
+    right:
+      - text: About
         href: index.qmd
-      - text: "About"
-        href: about.qmd
-
-filters:
-  - mcanouil/iconify
 
 format:
-  html:
-    theme:
-      light: cosmo            # tema claro
-      dark: darkly            # tema oscuro (toggle aparece solo)
-    css: styles.css
-    default-color-scheme: light
-    toc: true
-    toc-depth: 2
-    smooth-scroll: true
+  html: 
     grid:
-      body-width: 880px
-    include-in-header:
-      - text: |
-          <!-- Google Font -->
-          <link rel="preconnect" href="https://fonts.googleapis.com">
-          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-          <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+      body-width: 1000px
+    theme:
+      light:
+        - cosmo
+        - brand
+        - stylesheets/theme.scss
+        - stylesheets/projects.scss
+      dark:
+        - cosmo
+        - brand
+        - stylesheets/theme.scss
+        - stylesheets/projects.scss
+    lang: en-GB
+    date-format: 'dddd[, the] Do [of] MMMM, YYYY'
+    code-copy: true
+    code-link: true
+    code-overflow: wrap
+    anchor-sections: true
+    email-obfuscation: javascript
+    link-external-newwindow: true
+    fig-align: center
+    code-tools:
+      source: false
+      toggle: false
+      caption: none
     include-after-body:
+     # - file: assets/scripts/ordinal-dates.html
+      #- file: assets/scripts/current-year.html
+      #- file: assets/scripts/categories-alphabetical.html
+      #- file: assets/scripts/modal-clipboardjs.html
       - text: |
-          <!-- Reveal-on-scroll helper -->
           <script>
-          const els = document.querySelectorAll('.reveal');
-          const io = new IntersectionObserver((entries)=>{
-            entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('revealed'); }});
-          }, {threshold: .08});
-          els.forEach(el=>io.observe(el));
+            document.querySelectorAll('header#title-block-header div, header#title-block-header p').forEach(function(el) {
+              if (!el.textContent.trim()) {
+                el.style.display = 'none';
+                el.textContent = "";
+              }
+            });
           </script>
+
+lightbox: auto
+
+execute:
+  freeze: true
+
+
